@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ==================== TRANG CHỦ / HOME ==================== -->
+  <url>
+    <loc>https://automationland.vn/</loc>
+    <lastmod>2025-11-01T13:08:15+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/</loc>
+    <lastmod>2025-11-01T13:08:15+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/"/>
+  </url>
+
+  <!-- ==================== GIỚI THIỆU / ABOUT ==================== -->
+  <url>
+    <loc>https://automationland.vn/about-us/</loc>
+    <lastmod>2025-11-03T03:58:52+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/about-us/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/gioi-thieu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/about-us/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/gioi-thieu/</loc>
+    <lastmod>2025-11-03T03:59:06+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/about-us/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/gioi-thieu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/about-us/"/>
+  </url>
+
+  <!-- ==================== DỊCH VỤ / SERVICES ==================== -->
+  <url>
+    <loc>https://automationland.vn/vi/dich-vu/</loc>
+    <lastmod>2025-12-29T07:59:33+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/dich-vu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/vi/dich-vu/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/dich-vu/ung-dung-luyen-thi-chung-chi-moi-gioi/</loc>
+    <lastmod>2026-03-06T04:09:35+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.64</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/dich-vu/ung-dung-luyen-thi-chung-chi-moi-gioi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/vi/dich-vu/ung-dung-luyen-thi-chung-chi-moi-gioi/"/>
+  </url>
+
+  <!-- ==================== LIÊN HỆ / CONTACT ==================== -->
+  <url>
+    <loc>https://automationland.vn/contact/</loc>
+    <lastmod>2025-11-03T04:02:51+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.64</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/lien-he/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/contact/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/lien-he/</loc>
+    <lastmod>2025-11-03T04:02:35+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.64</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/lien-he/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/contact/"/>
+  </url>
+
+  <!-- ==================== TUYỂN DỤNG / CAREER ==================== -->
+  <url>
+    <loc>https://automationland.vn/career/</loc>
+    <lastmod>2025-11-03T04:00:11+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.51</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/career/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/tuyen-dung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/career/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/tuyen-dung/</loc>
+    <lastmod>2025-11-03T04:01:35+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.51</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automationland.vn/career/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/tuyen-dung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/career/"/>
+  </url>
+
+  <!-- ==================== Blog ==================== -->
+  <url>
+    <loc>https://automationland.vn/vi/blog/</loc>
+    <lastmod>2026-05-11T04:08:44+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/vi/blog/"/>
+  </url>
+  <url>
+    <loc>https://automationland.vn/vi/blog/ung-dung-3d-xem-nha-truc-tiep-tu-xa-cho-nguoi-mua-ban-ron/</loc>
+    <lastmod>2026-05-11T04:09:35+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.64</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://automationland.vn/vi/blog/ung-dung-3d-xem-nha-truc-tiep-tu-xa-cho-nguoi-mua-ban-ron/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://automationland.vn/vi/blog/ung-dung-3d-xem-nha-truc-tiep-tu-xa-cho-nguoi-mua-ban-ron/"/>
+  </url>
+
+</urlset>

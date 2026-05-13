@@ -1,0 +1,19 @@
+<IfModule mod_headers.c>
+  # ✅ Cho phép CORS từ mọi domain
+  Header always set Access-Control-Allow-Origin "*"
+  Header always set Access-Control-Allow-Methods "GET, OPTIONS"
+  Header always set Access-Control-Allow-Headers "Origin, Content-Type, Accept"
+
+  # ✅ Ngăn cache (buộc tải lại mỗi lần)
+  Header always set Cache-Control "no-cache, no-store, must-revalidate"
+  Header always set Pragma "no-cache"
+  Header always set Expires "0"
+</IfModule>
+
+<IfModule mod_mime.c>
+  # ✅ Đảm bảo file .js có đúng content-type
+  AddType application/javascript .js
+</IfModule>
+
+# ✅ Ngăn hiển thị danh sách file trong thư mục
+Options -Indexes

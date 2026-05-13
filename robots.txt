@@ -1,0 +1,12 @@
+User-agent: * 
+# Chặn tất cả mặc định 
+Disallow:/cgi-bin/ 
+Disallow:/nc_assets/ 
+Disallow:/vinhomesgreenparadise/ 
+Disallow:/hoimoigioibds/ 
+Disallow:/sungroupcorp/ 
+Disallow:/thegio/ 
+Disallow:/westgate/ 
+Disallow:/marketvinhomes/ 
+Sitemap:https://automationland.vn/sitemap.xml
+
